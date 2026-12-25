@@ -1,6 +1,6 @@
 # SIFETRADE company website
 
-A responsive, bilingual (English / Simplified Chinese) one-page company introduction website built with plain HTML, CSS and JavaScript.
+A responsive, bilingual (English / Simplified Chinese) one-page company website for warehousing, export agency and logistics services, built with plain HTML, CSS and JavaScript.
 
 ## Files
 - `index.html` — page structure and content
@@ -36,3 +36,11 @@ Also update:
 - The hero image and Google Fonts are loaded from external services and therefore need an internet connection. You can replace the image URL in `styles.css` with a company-owned image.
 - Do not publish unverified claims, customer information, confidential documents or partner logos without permission.
 - GitHub Pages is suitable for a static company profile site. A server-backed enquiry system, CRM or product database would require an additional service.
+
+
+## Current business positioning
+- Warehousing
+- Export agency
+- Logistics coordination
+
+The site is service-led rather than product-led. Confirm the precise scope of each service before launch.
