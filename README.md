@@ -39,8 +39,8 @@ Also update:
 
 
 ## Current business positioning
-- Warehousing
-- Export agency
-- Logistics coordination
+- Third-party warehousing
+- End-to-end export agency
+- Sea, air and land freight coordination (multimodal logistics)
 
 The site is service-led rather than product-led. Confirm the precise scope of each service before launch.
